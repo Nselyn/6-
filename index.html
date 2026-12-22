@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор стоимости услуги</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Калькулятор стоимости услуги</h1>
+
+  <form>
+    <fieldset>
+      <legend>Тип услуги:</legend>
+
+      <p>
+        <label>
+          <input type="radio" name="serviceType" value="basic" checked>
+          Базовая услуга — 100 руб.
+        </label>
+      </p>
+      <p>
+        <label>
+          <input type="radio" name="serviceType" value="withOptions">
+          Услуга с опциями — 200 руб.
+        </label>
+      </p>
+      <p>
+        <label>
+          <input type="radio" name="serviceType" value="withProperty">
+          Услуга со свойством — 300 руб.
+        </label>
+      </p>
+    </fieldset>
+
+    <p id="optionsBlock" hidden>
+      <label for="options">Опция:</label>
+      <select id="options">
+        <option value="0">Без опции</option>
+        <option value="50">Опция A (+50 руб.)</option>
+        <option value="100">Опция B (+100 руб.)</option>
+      </select>
+    </p>
+
+    <p id="propertyBlock" hidden>
+      <label>
+        <input type="checkbox" id="property">
+        Дополнительное свойство (+80 руб.)
+      </label>
+    </p>
+
+    <p>
+      <label for="quantity">Количество:</label>
+      <input type="text" id="quantity" value="1">
+    </p>
+
+    <p>Стоимость: <span id="total">0</span> руб.</p>
+  </form>
+</body>
+</html>
